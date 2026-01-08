@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.data/
+.env
+.DS_Store
+Thumbs.db
+.data
+.env*
+# Exclude persisted vector DB to keep repo light
+/data/chroma_db/
+/data/chroma_db/**
+# Exports and eval artifacts
+chroma_db_export.zip
+evaluation_results.csv
